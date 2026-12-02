@@ -22,7 +22,7 @@
 
 #### Dashboard:
 
-![Dashboard.png](../assignments/mockups/underwood-mockups/Main Menu Wireframe.png)
+![Dashboard.png](../assignments/mockups/underwood-mockups/MainMenuWireframe.png)
  - This is where the user can access various features of the application including View All Words, Search for a Word, Add a Word, Edit a word, view the Word of the Day, and see the 10 most recently added words.
 
 #### View All Words/Results:
