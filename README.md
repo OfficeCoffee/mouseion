@@ -14,12 +14,11 @@
 
 **Project Images**:
 
-(Insert dashboard)
+![Dashboard.png](images/Dashboard.png)
 
-(Insert view all words)
+![AddWord.png](images/AddWord.png)
 
-(Insert add word pop up)
-
+![ViewAllWords.png](images/ViewAllTable.png)
 
 **Project Composition:** Each section of the project can be seen in their individual repos and their README's are linked below.
 
