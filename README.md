@@ -14,13 +14,13 @@
 
 ## Project Images
 
-![Dashboard](Project-Images/dashboard.png)
+![Dashboard](project-images/dashboard.png)
 
-![View All Words](Project-Images/view-all-table.png)
+![View All Words](project-images/view-all-table.png)
 
-![Add Word](Project-Images/add-word.png)
+![Add Word](project-images/add-word.png)
 
-![Delete Word](Project-Images/delete-word.png)
+![Delete Word](project-images/delete-word.png)
 
 ## Project Composition 
 
