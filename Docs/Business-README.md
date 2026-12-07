@@ -8,8 +8,6 @@
 
 **Core User:** Logophile
 
-
-
 **What:**
 
 - **Search:** A specific word they want to find
