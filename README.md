@@ -2,34 +2,38 @@
 
 **Team name:** ReverseOsmosis
 
-**Application Name:** Mousion (Custom word organizer)
+**Project Name:** Mouseion (Custom word organizer)
 
-**Application Overview:** Allows users to store interesting words.
+**Project Overview:** Allows users to store interesting words.
 
-**Description**: The application allows users store words they find interesting along with their definition and origin (where they learned the word from). Users can access all their stored words at the press of a button or search for specific words by a searchbar. The app's dashboard also features the ten most recently added words and a word of the day.
+**Project Description**: The application allows users store words they find interesting along with their definition and origin (where they learned the word from). Users can access all their stored words at the press of a button or search for specific words by a search bar. The app's dashboard also features the ten most recently added words and a word of the day.
 
 **Project Goals:**
  - Create an application capable of storing multiple words with a frontend, backend, and database.
  - Create a user interface capable of accessing the words data base and add additional words.
 
-**Project Images**:
+## Project Images
 
-![Dashboard.png](images/Dashboard.png)
+![Dashboard](Project-Images/dashboard.png)
 
-![AddWord.png](images/AddWord.png)
+![View All Words](Project-Images/view-all-table.png)
 
-![ViewAllWords.png](images/ViewAllTable.png)
+![Add Word](Project-Images/add-word.png)
 
-**Project Composition:** Each section of the project can be seen in their individual repos and their README's are linked below.
+![Delete Word](Project-Images/delete-word.png)
 
-[Business Requirements](Business_README/README.md)
+## Project Composition 
 
-[UI/UX](UIUX_README/README.md)
+[Business Requirements](Business-README/README.md): Contains our business requirements or the what, when, why, where and how our user should interact with our application. 
+
+[UI/UX](UIUX-README/README.md): Contains our overall designs work for our application including mockups, brand guide, and wireframes.
+
+## Connected Repos
+
+Each section of the project can be seen below in their respective repos.
 
 [Database Design Repository](https://github.com/OfficeCoffee/mouseion-database)
 
 [API Repository](https://github.com/OfficeCoffee/mouseion-api)
 
 [Web Design Repository](https://github.com/OfficeCoffee/mouseion-ui)
-
-
