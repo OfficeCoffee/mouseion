@@ -1,7 +1,7 @@
 # UI/UX design
 
 ## Userflow:
-![Userflow.png](../docs/official_userflow.png)
+![Userflow.png](../docs/official-userflow.png)
  - All users start at the Dashboard and can choose to either View All Words, Edit a Word, Add a new Word, or Search for a Word.
 
 #### View All Words:
@@ -17,12 +17,12 @@
  - Here users can type a specific word and be taken to view the word's records. If no records exist, then the user will be brought back to the dashboard. If the word's record does exist, then the user can delete it, edit it's fields, or add a new word.
 
 ## Wireframes:
-![Wireframe.png](../docs/official_wireframe_consolidation.png)
+![Wireframe.png](../docs/official-wireframe-consolidation.png)
  - All wireframes are consolidated above to show how they link to each other.
 
 #### Dashboard:
 
-![Dashboard.png](../assignments/mockups/underwood-mockups/MainMenuWireframe.png)
+![Dashboard.png](../mockups//main-menu.png)
  - This is where the user can access various features of the application including View All Words, Search for a Word, Add a Word, Edit a word, view the Word of the Day, and see the 10 most recently added words.
 
 #### View All Words/Results:
@@ -47,7 +47,7 @@
  - This popup contains 3 fields Word, Origin, and Definition. None of these field will be modifiable to the user here. If the user wants to modify the fields, they can click the "Edit" button in the top right.
 
 ## Brandguide:
-![Brandguide.png](../docs/official_brandguide.png)
+![Brandguide.png](../docs/official-brandguide.png)
  - Created with pleasing colors in mind.
  - Meant to mimic a cozy place to store words with minimal stress.
 
