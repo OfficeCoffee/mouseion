@@ -24,9 +24,9 @@
 
 ## Project Composition 
 
-[Business Requirements](Business-README/README.md): Contains our business requirements or the what, when, why, where and how our user should interact with our application. 
+[Business Requirements](docs/Business-README.md): Contains our business requirements or the what, when, why, where and how our user should interact with our application. 
 
-[UI/UX](UIUX-README/README.md): Contains our overall designs work for our application including mockups, brand guide, and wireframes.
+[UI/UX](docs/UIUX-README.md): Contains our overall designs work for our application including mockups, brand guide, and wireframes.
 
 ## Connected Repos
 
