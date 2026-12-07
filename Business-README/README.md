@@ -1,12 +1,14 @@
 **Team name:** ReverseOsmosis
 
-**Application Name:** Mousion (Custom word organizer)
+**Application Name:** Mouseion (Custom word organizer)
 
 **Vision:** To create a place where people can organize interesting words.
 
 **Mission:** To create an organizer that can capture unique words and their associated context.
 
-**Core User:** Logofile
+**Core User:** Logophile
+
+
 
 **What:**
 

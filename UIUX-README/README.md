@@ -26,24 +26,24 @@
  - This is where the user can access various features of the application including View All Words, Search for a Word, Add a Word, Edit a word, view the Word of the Day, and see the 10 most recently added words.
 
 #### View All Words/Results:
-![ViewAll.png](../assignments/mockups/shearer-mockups/ViewAllV2.png)
+![ViewAll.png](../mockups/view-words-table.png)
  - This page is accessed the "View All Words" button on the Dashboard. Here the user can see the all words in their deck along with their definitions or can choose to go back the Dashboard by the back arrow in the top left corner. Users can also choose to edit or delete any word in their deck here.
  - Similarly this page is also seen when searching for a specific word and features the same functionality except "View All Words" is replaced with "Results". 
 
 #### Delete:
-![DeletePopUp.png](../assignments/mockups/shearer-mockups/DeletePopUp.png)
+![DeletePopUp.png](../mockups/delete-popup.png)
 - This popup is displayed to the user when they choose to delete a word. It also prevents the user from accidentally performing an irreversible/destructive action.
 
 #### Edit Word:
-![Edit.png](../assignments/mockups/taylor-mockups/new_edit_word_record_wireframe.png)
+![Edit.png](../mockups/edit-word-popup.png)
  - This popup contains 3 fields Word, Origin, and Definition. These fields will contain text, allow the user to change the text, and permanently save the modified text by the "Save" button in the top right.
 
 #### Add Word:
-![Add.png](../assignments/mockups/taylor-mockups/revised_add_wireframe.png)
+![Add.png](../mockups/add-word-popup.png)
  - This popup contains 3 fields Word, Origin, and Definition. These fields will be empty and the user can add text to each of these to add a new word entry to the deck by the "Add" button in the top right.
 
 #### View Word Entry:
-![ViewWord.png](../assignments/mockups/taylor-mockups/new_view_word_record_wireframe.png)
+![ViewWord.png](../mockups/view-word-popup.png)
  - This popup contains 3 fields Word, Origin, and Definition. None of these field will be modifiable to the user here. If the user wants to modify the fields, they can click the "Edit" button in the top right.
 
 ## Brandguide:
